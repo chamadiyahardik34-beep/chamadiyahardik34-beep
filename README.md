@@ -20,5 +20,5 @@ I am continuously learning and improving across:
 
 ## Contact
 
-- GitHub: [@hardik_1213](https://github.com/@hardik_1213)
+- GitHub: [@chamadiyahardik34-beep](https://github.com/@chamadiyahardik34-beep)
 - Email: chamadiyahardik34@gmail.com
