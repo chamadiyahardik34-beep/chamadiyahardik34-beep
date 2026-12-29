@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Hardik Chamadiya
 
-<!--
-**chamadiyahardik34-beep/chamadiyahardik34-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering student focused on building practical software projects and strengthening my development skills.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning programming, software development, and computer science fundamentals
+- Building projects through consistent practice
+- Interested in collaborating on practical and beginner-friendly projects
+- Open to learning opportunities and technical challenges
+
+## Tech Stack
+
+I am continuously learning and improving across:
+
+- Programming fundamentals
+- Data structures and algorithms
+- Web development
+- Git and GitHub
+
+## Contact
+
+- GitHub: [@chamadiyahardik34-beep](https://github.com/chamadiyahardik34-beep)
+- Email: chamadiyahardik34@gmail.com
